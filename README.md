@@ -6,11 +6,15 @@ macOS 26 Tahoe ネイティブのターミナルアプリ。SwiftUI + SwiftTerm 
 
 最新版は [Releases](https://github.com/Tackrow/TermiNyal/releases/latest) から取得できます。
 
-1. `TermiNyal-x.y.z.zip` をダウンロードして展開
-2. `TermiNyal.app` を `/Applications` に移動
+1. **`TermiNyal-x.y.z.dmg`** をダウンロードして開く
+2. `TermiNyal` を隣の `Applications` へドラッグ
 3. 初回起動
 
 Developer ID 署名 + Apple 公証済みのため、Gatekeeper の警告なしに起動できます。
+
+> 同じリリースにある `TermiNyal-x.y.z.zip` は**アプリ内アップデート用**です。
+> 手で入れるときは DMG を使ってください — アプリが `/Applications` にないと、
+> アップデートが完了しないことがあります。
 
 ## アップデート
 
